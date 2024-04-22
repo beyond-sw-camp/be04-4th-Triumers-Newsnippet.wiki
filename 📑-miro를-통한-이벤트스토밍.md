@@ -1,0 +1,1 @@
+<img src="https://github.com/beyond-sw-camp/be04-4th-Triumers-Newsnippet/blob/main/docs/miro.png">
